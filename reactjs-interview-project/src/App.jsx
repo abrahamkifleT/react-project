@@ -9,12 +9,14 @@ import { menus } from './components/tree-view/data'
 import QRCodeGenerator from './components/qr-code-generator'
 import LightDarkMode from './components/light-dark-mode'
 import ScrollIndicator from './components/scroll-indicator'
+import TabTest from './components/custom-tabs/tab-test'
+import ModalTest from './components/custom-modal-popup/modal-test'
 
 
 function App() {
 
   return (
-    <div className='App'>
+    <div >
       {/* this is accordinan component */}
       {/* <Accordian /> */}
 
@@ -43,7 +45,14 @@ function App() {
       {/* <LightDarkMode /> */}
 
       {/* Scroll Indicator Component */}
-      <ScrollIndicator url={'https://dummyjson.com/products?limit=100'} />
+      {/* <ScrollIndicator url={'https://dummyjson.com/products?limit=100'} /> */}
+
+      {/* Custom tabs component */}
+      {/* <TabTest /> */}
+
+
+      {/* Custom Modal Component */}
+      <ModalTest />
 
     </div>
   )
